@@ -1,7 +1,7 @@
 """Write a grandma's one-line text message to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "A man called pretending to be you. He was so polite I knew it wasn't. We talk Sundays now. Love, Grandma"
+ENTRY = "A man called pretending to be you. He was so polite I knew it wasn't you. We talk on Sundays now. Love, Grandma"
 
 
 def main():
